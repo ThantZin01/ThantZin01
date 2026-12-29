@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 188" width="490" height="188" role="img" aria-labelledby="t d">
+  <title id="t">Stock Flow Management System</title>
+  <desc id="d">Full-stack MERN inventory and transactional order platform with MMK reporting.</desc>
+  <defs>
+    <radialGradient id="vig" cx=".5" cy=".5" r=".75">
+      <stop offset=".55" stop-color="#b98d58" stop-opacity="0"/>
+      <stop offset="1" stop-color="#8b6a3a" stop-opacity=".45"/>
+    </radialGradient>
+    <radialGradient id="stain" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#9a6b35" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#9a6b35" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="5"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 .38  0 0 0 0 .27  0 0 0 0 .13  .32 0 0 0 0"/>
+    </filter>
+    <clipPath id="clip"><rect width="490" height="188" rx="10"/></clipPath>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 1L10 5L0 9L2.5 5Z" fill="#2a1f14"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Georgia,'Times New Roman','Iowan Old Style',serif; }
+    .fade { opacity: 0; animation: fade 1s ease-out forwards; }
+    .draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 2.4s ease-out forwards; }
+    .pulse { animation: pulse 1.8s ease-in-out infinite; }
+    @keyframes fade { to { opacity: 1; } }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+  </style>
+  <g clip-path="url(#clip)"><rect width="490" height="188" fill="#f2e8d0"/><ellipse cx="98.0" cy="150.4" rx="220" ry="90" fill="url(#stain)"/><ellipse cx="303.8" cy="28.2" rx="260" ry="80" fill="url(#stain)"/><rect width="490" height="188" filter="url(#grain)"/><rect width="490" height="188" fill="url(#vig)"/></g>
+  <path class="draw" pathLength="1" style="animation-delay:0.1s" d="M6.3 6.6L45.7 6.3L86.5 5.4L124.8 5.8L165.4 5.4L204.7 6.7L244.8 5.4L284.3 6.1L324.1 6.0L364.6 5.9L404.3 6.6L443.3 6.8L483.5 5.2L484.5 20.8L484.1 34.8L484.5 49.7L484.4 64.2L484.1 79.6L483.8 94.0L483.2 108.9L484.3 122.7L484.1 138.4L483.3 153.3L484.7 166.5L483.5 181.3L443.7 181.3L404.3 181.6L364.1 181.9L324.4 182.5L285.2 181.3L244.5 181.1L204.9 181.3L165.7 182.5L126.4 181.5L84.8 182.5L45.7 182.8L5.8 181.7L5.2 168.1L6.0 152.6L5.9 138.5L6.6 123.3L5.4 108.5L6.7 93.8L6.3 79.4L5.9 64.8L5.5 50.1L6.7 34.6L5.8 21.4Z" fill="none" stroke="#2a1f14" stroke-width="1.6" stroke-linecap="round" stroke-opacity="1" />
+  <path class="draw" pathLength="1" style="animation-delay:0.3s" d="M12.7 11.3L51.0 12.2L90.1 12.0L128.0 11.7L167.6 12.3L205.8 12.2L245.2 12.2L283.2 11.9L322.4 12.1L361.3 11.5L400.6 11.7L439.6 11.7L478.1 12.4L477.5 26.0L477.4 39.9L477.3 53.3L477.8 66.2L477.9 80.3L477.9 93.5L478.0 107.4L478.7 121.2L477.9 134.6L478.7 148.4L478.2 162.8L477.9 176.4L438.9 175.5L399.7 175.9L362.0 175.6L322.6 176.4L283.5 175.5L245.0 175.9L206.8 176.6L167.0 176.1L128.4 175.3L89.6 176.6L50.6 176.1L12.3 175.4L12.6 161.8L11.7 149.0L11.3 134.8L11.5 121.3L11.3 107.2L11.6 93.4L11.4 79.9L12.0 66.2L12.4 52.9L11.7 39.0L12.5 25.0Z" fill="none" stroke="#2a1f14" stroke-width="0.7" stroke-linecap="round" stroke-opacity="0.55" />
+  <circle cx="54" cy="64" r="26" fill="#f8f0de" stroke="#2a1f14" stroke-width="1.4"/>
+  <g transform="translate(38.0 48.0) scale(1.333)" fill="none" stroke="#2a1f14" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></g>
+  <text x="96" y="44" font-size="10" letter-spacing="3" fill="#8b5e34">PROJECT 02</text>
+  <circle class="pulse" cx="402" cy="40" r="4" fill="#4f7a3a"/>
+  <text x="412" y="44" font-size="10" letter-spacing="2" fill="#4f7a3a">LIVE</text>
+  <text x="96" y="68" font-size="18" font-weight="700" fill="#2a1f14">Stock Flow Management System</text>
+  <text x="96" y="90" font-size="12.5" font-style="italic" fill="#4a3624">Full-stack MERN inventory &amp; transactional order platform.</text>
+  <g class="fade" style="animation-delay:.8s">
+    <path d="M30.1 115.7L64.8 116.1L99.5 115.8L134.0 116.2L134.3 123.3L133.9 130.6L134.2 137.9L99.4 138.2L64.7 137.7L29.8 138.1L29.7 130.9L30.0 123.2Z" fill="#f8f0de" stroke="#2a1f14" stroke-width="1.1" stroke-linejoin="round"/>
+    <text x="82.0" y="131.4" font-size="11.5" text-anchor="middle" fill="#2a1f14">MongoDB Atlas</text>
+    <path d="M140.2 115.9L163.5 116.2L186.8 115.7L210.1 116.0L210.3 123.4L209.9 130.8L210.0 138.1L186.6 137.9L163.4 138.2L140.0 137.8L139.9 130.7L140.1 123.1Z" fill="#f8f0de" stroke="#2a1f14" stroke-width="1.1" stroke-linejoin="round"/>
+    <text x="175.0" y="131.4" font-size="11.5" text-anchor="middle" fill="#2a1f14">Express 5</text>
+    <path d="M216.1 115.7L233.4 116.1L250.7 115.8L268.0 116.2L268.3 123.2L267.9 130.7L268.1 138.0L250.6 137.8L233.3 138.2L216.0 137.9L215.9 130.6L216.0 123.2Z" fill="#f8f0de" stroke="#2a1f14" stroke-width="1.1" stroke-linejoin="round"/>
+    <text x="242.0" y="131.4" font-size="11.5" text-anchor="middle" fill="#2a1f14">React</text>
+    <path d="M274.2 116.0L294.8 115.7L315.4 116.2L336.1 115.8L336.3 123.4L335.9 130.8L336.0 138.1L315.3 137.9L294.7 138.2L274.0 137.8L273.9 130.6L274.1 123.1Z" fill="#f8f0de" stroke="#2a1f14" stroke-width="1.1" stroke-linejoin="round"/>
+    <text x="305.0" y="131.4" font-size="11.5" text-anchor="middle" fill="#2a1f14">Node.js</text>
+    <path d="M342.1 115.8L370.8 116.2L399.5 115.7L428.0 116.1L428.3 123.3L427.9 130.7L428.1 138.0L399.4 137.8L370.7 138.2L342.0 137.9L341.9 130.6L342.0 123.2Z" fill="#f8f0de" stroke="#2a1f14" stroke-width="1.1" stroke-linejoin="round"/>
+    <text x="385.0" y="131.4" font-size="11.5" text-anchor="middle" fill="#2a1f14">Mongoose 9</text>
+    <path d="M30.1 144.0L71.5 144.3L112.8 143.8L154.0 144.2L154.3 151.4L153.9 158.7L154.1 166.1L112.7 166.0L71.4 166.3L29.8 165.9L29.7 158.8L30.0 151.5Z" fill="#f8f0de" stroke="#2a1f14" stroke-width="1.1" stroke-linejoin="round"/>
+    <text x="92.0" y="159.4" font-size="11.5" text-anchor="middle" fill="#2a1f14">ACID Transactions</text>
+    <path d="M160.2 144.1L196.1 143.8L232.0 144.3L268.0 144.0L268.3 151.3L267.9 158.8L268.1 166.2L231.9 165.9L196.0 166.2L160.0 165.8L159.9 158.6L160.1 151.4Z" fill="#f8f0de" stroke="#2a1f14" stroke-width="1.1" stroke-linejoin="round"/>
+    <text x="214.0" y="159.4" font-size="11.5" text-anchor="middle" fill="#2a1f14">MMK Reporting</text>
+    <path d="M274.1 144.0L298.0 144.3L322.0 143.9L346.0 144.2L346.3 151.4L345.9 158.7L346.1 166.1L321.9 166.0L298.0 166.2L274.0 165.9L273.9 158.7L274.0 151.4Z" fill="#f8f0de" stroke="#2a1f14" stroke-width="1.1" stroke-linejoin="round"/>
+    <text x="310.0" y="159.4" font-size="11.5" text-anchor="middle" fill="#2a1f14">REST API</text>
+  </g>
+</svg>

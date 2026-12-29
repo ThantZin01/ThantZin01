@@ -1,50 +1,47 @@
 <div align="center">
-
-<img src="banner.svg" alt="Thant Zin Phyo — Software Developer. I write code that ships." width="100%">
-
-<a href="mailto:thantzinphyo.business77@gmail.com"><img src="https://img.shields.io/badge/Email-3B2A1A?style=for-the-badge&logo=gmail&logoColor=F3E9D2" alt="Email"></a>
-<a href="https://portfolio-website-3g9.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-8B5A2B?style=for-the-badge&logo=googlechrome&logoColor=F3E9D2" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/thant-zin-38304241b/"><img src="https://img.shields.io/badge/LinkedIn-3B2A1A?style=for-the-badge&logo=linkedin&logoColor=F3E9D2" alt="LinkedIn"></a>
-<a href="https://www.tiktok.com/@bside101"><img src="https://img.shields.io/badge/TikTok-8B5A2B?style=for-the-badge&logo=tiktok&logoColor=F3E9D2" alt="TikTok"></a>
-
+  <img src="assets/header.svg" alt="Thant Zin Phyo — Software Developer at Areative Digital" width="100%"/>
 </div>
 
-<br>
-
-### 👋 Hi, I'm Thant
-
-```ts
-const thant = {
-  role: "Software Developer",
-  focus: ["Full-stack products", "Clean architecture", "Automating the boring stuff"],
-  dailyDriver: ["React", "Next.js", "Node.js", "PostgreSQL"],
-  principles: ["Readable code", "Interfaces that stay out of the way"],
-  motto: "I write code that ships.",
-};
-```
-
-<br>
-
-### 🚀 Selected work
-
-| Project | What it is | Stack | Links |
-| :-- | :-- | :-- | :-- |
-| **Dormitory Management System** | Admin platform with role-based access, automated room allocation and shared utility billing | Next.js · Prisma · PostgreSQL | [![Live](https://img.shields.io/badge/Live-4C7A3A?style=flat-square&logo=vercel&logoColor=white)](https://dms-system-iota.vercel.app/) [![Code](https://img.shields.io/badge/Code-3B2A1A?style=flat-square&logo=github&logoColor=F3E9D2)](https://github.com/ThantZin01/dms-system) |
-| **Morning Haze POS** | Web POS for real-time ordering, inventory deduction and cashier shift reports | Next.js · TypeScript · Prisma | [![Live](https://img.shields.io/badge/Live-4C7A3A?style=flat-square&logo=vercel&logoColor=white)](https://morning-haze-pos.vercel.app/) [![Code](https://img.shields.io/badge/Code-3B2A1A?style=flat-square&logo=github&logoColor=F3E9D2)](https://github.com/ThantZin01/morning-haze-pos) |
-| **GrokRoast** | Interactive 3D app that critiques your ideas out loud using Web Speech | React · Three.js · Tailwind | [![Code](https://img.shields.io/badge/Code-3B2A1A?style=flat-square&logo=github&logoColor=F3E9D2)](https://github.com/ThantZin01/GrokRoast) |
-
-<br>
-
-### 🧰 Tech stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,js,ts,php,py,react,nextjs,tailwind,bootstrap,nodejs,spring,laravel,kotlin,mysql,postgres,prisma,supabase,firebase,docker,azure,vercel,cloudflare,linux,git,figma,postman,blender,vscode&perline=9&theme=light" alt="Tech stack icons">
+<p align="center">
+  <a href="mailto:thantzinphyo.business77@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="44"/></a>
+  <a href="https://portfolio-website-3g9.pages.dev/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"/></a>
+  <a href="https://www.linkedin.com/in/thant-zin-38304241b/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"/></a>
+  <a href="https://www.tiktok.com/@bside101"><img src="assets/btn-tiktok.svg" alt="TikTok" height="44"/></a>
 </p>
 
-<br>
+<p align="center">
+  <img src="assets/about.svg" alt="About: Software Developer at Areative Digital and freelance full-stack engineer building web and cross-platform mobile apps. BEng (Hons) Jan 2027, HND Computing Level 5, ITPEC IP, Japanese N5, VarCamp 2026 Speaker, NASA Space Apps 2026." width="100%"/>
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="assets/ribbon-projects.svg" alt="Projects" width="100%"/>
+</p>
 
-<sub>© 2026 Thant Zin Phyo</sub>
+<p align="center">
+  <img src="assets/card-dms.svg" alt="Dormitory Management System: bilingual (EN/MY) installable PWA built with Next.js 16, React 19, TypeScript, Prisma, Neon PostgreSQL, Better Auth, and Serwist" width="49%"/>
+  <img src="assets/card-stockflow.svg" alt="Stock Flow Management System: full-stack MERN inventory and transactional order platform with Express 5, MongoDB Atlas, Mongoose 9 ACID transactions, and MMK reporting" width="49%"/>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://dms-system-iota.vercel.app/"><img src="assets/btn-dms-live.svg" alt="DMS live demo" height="44"/></a>
+  <a href="https://github.com/ThantZin01/dms-system"><img src="assets/btn-dms-code.svg" alt="DMS source code" height="44"/></a>
+  &nbsp;&nbsp;
+  <a href="https://stockflow-sigma-liard.vercel.app"><img src="assets/btn-stockflow-live.svg" alt="StockFlow live demo" height="44"/></a>
+  <a href="https://github.com/ThantZin01/stockflow"><img src="assets/btn-stockflow-code.svg" alt="StockFlow source code" height="44"/></a>
+</p>
+
+<p align="center">
+  <img src="assets/ribbon-stack.svg" alt="Engineering stack" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="assets/architecture.svg" alt="Reference architecture: Next.js 16 and React 19 client, Server Actions and Express API, Prisma and Mongoose ORM with ACID transactions, PostgreSQL (Neon) and MongoDB Atlas, deployed on Vercel" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="assets/toolbox.svg" alt="Toolbox. Languages: TypeScript, JavaScript, Java, Python, PHP, Kotlin. Frontend and mobile: Next.js, React, React Native, Tailwind CSS, Framer Motion, GSAP, Serwist PWA. Backend and data: Node.js, Express.js, MongoDB, PostgreSQL, Prisma, Mongoose, Better Auth, Neon, Firebase. Cloud and DevOps: Vercel, Cloudflare, MongoDB Atlas, Docker, Azure, DigitalOcean, Linux, Git. Tools and workflows: VS Code, Cursor, Antigravity, Figma, Blender, Postman, Agentic Dev, Automation." width="100%"/>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Building real-world systems — Thant Zin Phyo · Areative Digital" width="100%"/>
+</p>
